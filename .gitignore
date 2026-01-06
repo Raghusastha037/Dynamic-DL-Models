@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+saved_models/
+*.h5
+*.joblib
+*.pt
+
+# Datasets (large)
+dataset/
+Bird Species Dataset/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
